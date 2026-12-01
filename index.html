@@ -1,0 +1,187 @@
+<!doctype html>
+<!--
+  Latihan ASAS Matematika Kelas IX
+  © Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.
+-->
+<html lang="id"><head><meta charset="utf-8">
+<meta name="author" content="Kak Nur Khalimah">
+<meta name="copyright" content="© Kak Nur Khalimah">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan ASAS Matematika Kelas IX</title>
+<style>
+:root{--bg:#f4f8fc;--gr:#d6e4f2;--cd:#fff;--ink:#12263f;--mu:#566b85;--ac:#1f5fbf;--acb:#e3eefc;--ok:#1b7f4b;--okb:#e0f3e8;--bad:#c0392b;--badb:#fbe5e2;--bd:#c3d3e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1722;--gr:#1a2a3d;--cd:#16212f;--ink:#e6edf5;--mu:#9bb0c8;--ac:#6aa6ff;--acb:#1c3150;--ok:#58c88a;--okb:#143324;--bad:#ff8a7a;--badb:#3a1c19;--bd:#2c3f57}}
+:root[data-theme="dark"]{--bg:#0f1722;--gr:#1a2a3d;--cd:#16212f;--ink:#e6edf5;--mu:#9bb0c8;--ac:#6aa6ff;--acb:#1c3150;--ok:#58c88a;--okb:#143324;--bad:#ff8a7a;--badb:#3a1c19;--bd:#2c3f57}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--gr) 1px,transparent 1px),linear-gradient(90deg,var(--gr) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:640px;margin:0 auto;padding:1rem 1rem 3rem}
+h1{font-size:1.55rem;line-height:1.2;margin:.2rem 0 .4rem}
+h2{font-size:1.1rem;margin:1.2rem 0 .4rem}
+.cd{background:var(--cd);border:1.5px solid var(--bd);border-radius:12px;padding:1rem;margin:.8rem 0}
+.mu{color:var(--mu);font-size:.9rem}
+label{display:block;font-weight:600;margin:.7rem 0 .2rem}
+select,textarea{width:100%;font:inherit;color:inherit;background:var(--cd);border:1.5px solid var(--bd);border-radius:10px;padding:.7rem}
+textarea{min-height:9rem}
+button{font:inherit;color:inherit;cursor:pointer}
+.bt{display:block;width:100%;min-height:48px;border:0;border-radius:10px;background:var(--ac);color:var(--bg);font-weight:700;padding:.7rem 1rem;margin:.5rem 0}
+.bt.sc{background:var(--cd);color:var(--ink);border:1.5px solid var(--bd)}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:2px solid var(--ac);display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.55rem 1rem;max-width:none}
+.hd b{font-size:1.05rem}
+.tm{font-variant-numeric:tabular-nums;font-weight:700}
+.tm.lo{color:var(--bad)}
+.sm{min-height:40px;border:1.5px solid var(--bd);background:var(--cd);border-radius:8px;padding:.3rem .8rem}
+.q{white-space:pre-line;margin:.2rem 0 .6rem}
+.op{display:flex;gap:.7rem;width:100%;text-align:left;min-height:48px;padding:.7rem;border:1.5px solid var(--bd);background:var(--cd);border-radius:10px;margin:.45rem 0}
+.op i{font-style:normal;font-weight:700;min-width:1.5rem;color:var(--ac)}
+.op.sel{border-color:var(--ac);background:var(--acb)}
+.op.ok{border-color:var(--ok);background:var(--okb)}
+.op.no{border-color:var(--bad);background:var(--badb)}
+.nv{display:flex;gap:.6rem}.nv .bt{margin:.4rem 0}
+.gd{display:grid;grid-template-columns:repeat(7,1fr);gap:.4rem}
+.nu{min-height:44px;border:1.5px solid var(--bd);background:var(--cd);border-radius:8px;font-weight:600}
+.nu.dn{background:var(--acb);border-color:var(--ac)}.nu.cu{outline:3px solid var(--ac)}
+.big{font-size:3.4rem;font-weight:800;line-height:1;color:var(--ac)}
+.row{display:flex;gap:.5rem;flex-wrap:wrap}.row>div{flex:1;min-width:5.5rem;border:1.5px solid var(--bd);border-radius:10px;padding:.5rem;text-align:center;background:var(--cd)}
+.row b{display:block;font-size:1.4rem}
+.br{height:10px;background:var(--gr);border-radius:5px;overflow:hidden;margin:.2rem 0 .7rem}.br span{display:block;height:100%;background:var(--ac)}
+.ch{display:flex;gap:.4rem;margin:.6rem 0}.ch button{flex:1;min-height:42px;border:1.5px solid var(--bd);background:var(--cd);border-radius:8px}.ch .on{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:700}
+.pb{border-left:4px solid var(--ac);padding:.2rem .8rem;margin:.6rem 0;white-space:pre-line;background:var(--acb);border-radius:0 8px 8px 0}
+.tg{display:inline-block;font-size:.8rem;border:1px solid var(--bd);border-radius:6px;padding:0 .4rem;margin-right:.3rem;color:var(--mu)}
+.bad{color:var(--bad);font-weight:600}.good{color:var(--ok);font-weight:600}
+svg.f{display:block;max-width:100%;width:260px;margin:.4rem 0}
+svg.f text{fill:var(--ink);font-size:11px}svg.f .ax{stroke:var(--mu)}svg.f .bx{fill:var(--cd);stroke:var(--ink)}
+footer{margin-top:2rem;text-align:center;font-size:.85rem;color:var(--mu)}
+</style></head><body>
+<main id="app"></main>
+<script>
+const M=["SPLDV","Jaring-jaring bangun ruang","Bangun ruang sisi datar","Lingkaran","Bangun ruang sisi lengkung"];
+// Format soal: [materi, level, teks, opsi("|") atau null untuk uraian, kunci(0-3), pembahasan, gambar]
+const S=[
+[0,1,"Perhatikan empat pasang bentuk aljabar berikut. Pasangan yang merupakan sistem persamaan linear dua variabel (SPLDV) adalah ...","2x + y = 5 dan x² − y = 1|3x + 2y = 12 dan 2x − y = 1|xy + y = 6 dan x + 2y = 4|4x − 3 = 9 dan 5y + 2 = 7",1,"SPLDV = dua persamaan, dua variabel, pangkat satu, tanpa perkalian antarvariabel. Pasangan dengan x² dan dengan xy bukan SPLDV. Pasangan 4x − 3 = 9 dan 5y + 2 = 7 adalah dua persamaan satu variabel yang terpisah."],
+[0,1,"Perhatikan pernyataan berikut.\n(1) Memuat dua variabel yang masing-masing berpangkat satu.\n(2) Memuat suku perkalian antarvariabel, misalnya xy.\n(3) Terdiri atas dua persamaan yang harus dipenuhi oleh pasangan nilai variabel yang sama.\n(4) Koefisien setiap variabel harus berupa bilangan bulat positif.\n\nPernyataan yang merupakan ciri-ciri SPLDV adalah ...","(1) dan (2)|(2) dan (4)|(3) dan (4)|(1) dan (3)",3,"Pernyataan (1) dan (3) benar. (2) salah karena suku xy membuat persamaan tidak linear. (4) salah karena koefisien boleh negatif atau pecahan."],
+[0,2,"Di Pasar Jatibarang, Bu Sri membeli 3 kg mangga dan 2 kg jeruk seharga Rp95.000. Pak Darto membeli 2 kg mangga dan 4 kg jeruk seharga Rp110.000. Jika x adalah harga 1 kg mangga dan y adalah harga 1 kg jeruk, model matematika yang tepat adalah ...","3x + 2y = 110.000 dan 2x + 4y = 95.000|3x + 2y = 95.000 dan 4x + 2y = 110.000|3x + 2y = 95.000 dan 2x + 4y = 110.000|3x + 2y = 95.000 dan x + y = 110.000",2,"Bu Sri: 3x + 2y = 95.000. Pak Darto: 2x + 4y = 110.000. Koefisien dan total harga harus dipasangkan sesuai pembelian masing-masing."],
+[0,2,"Di koperasi sekolah, Rani membeli 4 buku tulis dan 3 pulpen dengan harga Rp29.000. Dina membeli 2 buku tulis dan 5 pulpen dengan harga Rp25.000. Kelvin membeli 3 buku tulis dan 2 pulpen, lalu membayar dengan uang Rp50.000. Uang kembalian yang diterima Kelvin adalah ...","Rp21.000|Rp29.000|Rp31.000|Rp35.000",1,"Misalkan buku = b, pulpen = p. 4b + 3p = 29.000 dan 2b + 5p = 25.000.\nKalikan persamaan kedua dengan 2: 4b + 10p = 50.000. Kurangkan: 7p = 21.000, jadi p = 3.000 dan b = 5.000.\nBelanja Kelvin = 3(5.000) + 2(3.000) = 21.000. Kembalian = 50.000 − 21.000 = Rp29.000."],
+[0,3,"Tarif masuk Wisata Mangrove Karangsong berbeda untuk dewasa dan anak-anak. Rombongan A (3 dewasa dan 5 anak) membayar Rp95.000, sedangkan rombongan B (4 dewasa dan 2 anak) membayar Rp80.000. Sebuah rombongan sekolah terdiri atas 3 guru (dewasa) dan 12 siswa (anak). Karena jumlah rombongan lebih dari 10 orang, rombongan mendapat potongan 10% dari total tarif. Jumlah yang harus dibayar rombongan sekolah tersebut adalah ...","Rp16.500|Rp165.000|Rp181.500|Rp148.500",3,"Misalkan dewasa = d, anak = a. 3d + 5a = 95.000 dan 4d + 2a = 80.000.\nPersamaan 1 × 2: 6d + 10a = 190.000. Persamaan 2 × 5: 20d + 10a = 400.000. Kurangkan: 14d = 210.000, jadi d = 15.000 dan a = 10.000.\nTotal = 3(15.000) + 12(10.000) = 165.000. Setelah potongan 10%: 165.000 × 0,9 = Rp148.500."],
+[0,2,"Pada bidang Kartesius digambar dua garis lurus. Garis p melalui titik (0, 2) dan (4, 0). Garis q melalui titik (1, −1) dan (3, 3). Kedua garis berpotongan di titik (2, 1). SPLDV yang direpresentasikan oleh kedua garis tersebut adalah ...","x + 2y = 4 dan 2x − y = 3|2x + y = 4 dan x − 2y = 3|x + 2y = 4 dan 2x + y = 3|x + 2y = 2 dan 2x − y = 3",0,"Garis p melalui (0, 2) dan (4, 0): x + 2y = 4.\nGaris q melalui (1, −1) dan (3, 3) dengan gradien 2: y + 1 = 2(x − 1), sehingga 2x − y = 3.\nTitik (2, 1) memenuhi keduanya.","g6"],
+[1,1,"Salsa akan membuat topi pesta berbentuk kerucut dari kertas karton. Susunan bangun datar yang tepat untuk membentuk jaring-jaring kerucut adalah ...","satu lingkaran dan satu persegi panjang|satu lingkaran dan satu segitiga sama kaki|satu lingkaran dan satu juring lingkaran|dua lingkaran dan satu persegi panjang",2,"Jaring-jaring kerucut = 1 lingkaran (alas) + 1 juring lingkaran (selimut). Selimut kerucut bukan segitiga. Susunan lingkaran dan persegi panjang adalah jaring-jaring tabung."],
+[1,1,"Bu Guru meminta siswa menggambar jaring-jaring limas segiempat. Kombinasi bangun datar penyusun jaring-jaring limas segiempat yang benar adalah ...","dua segiempat dan empat segitiga|satu segiempat dan empat segitiga|satu segiempat dan tiga segitiga|satu segiempat dan empat trapesium",1,"Limas segiempat = 1 alas segiempat + 4 sisi tegak berbentuk segitiga."],
+[1,2,"Perhatikan jaring-jaring prisma segiempat (balok) berikut. Setiap sisi diberi label I sampai VI. Sisi V menempel di atas sisi II dan sisi VI menempel di bawah sisi II.\n\nJika jaring-jaring tersebut dilipat menjadi balok, sisi yang berhadapan dengan sisi III adalah ...","sisi II|sisi IV|sisi V|sisi I",3,"Pada jaring berbentuk salib, sisi yang berselang satu sisi dalam satu baris saling berhadapan: I dengan III, II dengan IV, V dengan VI. Jadi sisi III berhadapan dengan sisi I.","g9"],
+[1,2,"Tenda regu pramuka berbentuk prisma segitiga. Bagian depan dan belakang berupa segitiga sama kaki dengan alas 3 m dan tinggi 2 m, panjang sisi miringnya 2,5 m, dan panjang tenda 4 m. Tenda tidak memakai lantai (langsung beralaskan tanah). Luas terpal minimal yang dibutuhkan untuk menutup seluruh bagian tenda adalah ...","20 m²|32 m²|26 m²|38 m²",2,"Luas terpal = 2 × (2,5 × 4) + 2 × (½ × 3 × 2) = 20 + 6 = 26 m². Tenda tanpa lantai, jadi alas tidak dihitung."],
+[2,1,"Sebuah bangun ruang memiliki alas dan tutup berbentuk segilima beraturan yang kongruen, dihubungkan oleh sisi-sisi tegak berbentuk persegi panjang. Banyak rusuk dan banyak sisi bangun ruang tersebut berturut-turut adalah ...","15 dan 7|10 dan 7|15 dan 6|12 dan 7",0,"Prisma segilima: sisi = 5 + 2 = 7; rusuk = 5 + 5 + 5 = 15."],
+[2,1,"Sebuah bangun ruang memiliki ciri: 5 sisi, 8 rusuk, 5 titik sudut, dan alasnya berbentuk persegi. Bangun ruang yang sesuai dengan ciri tersebut adalah ...","prisma segitiga|prisma segiempat|limas segitiga|limas segiempat",3,"Limas segiempat: 5 sisi, 8 rusuk, 5 titik sudut. Prisma segitiga memang 5 sisi tetapi 9 rusuk dan 6 titik sudut. Limas segitiga hanya 4 sisi, prisma segiempat 6 sisi."],
+[2,2,"Seorang pengrajin membuat miniatur tugu dari kayu berbentuk limas dengan alas persegi bersisi 12 cm. Tinggi sisi tegak (apotema) limas tersebut 10 cm. Volume kayu yang digunakan untuk miniatur tersebut adalah ...","288 cm³|480 cm³|384 cm³|1.152 cm³",2,"Tinggi limas t = √(10² − 6²) = 8 cm.\nV = ⅓ × 12 × 12 × 8 = 384 cm³."],
+[2,2,"Sebuah pengganjal pintu berbentuk prisma segitiga siku-siku. Panjang sisi siku-siku alasnya 9 cm dan 12 cm, sedangkan tinggi prisma 10 cm. Luas seluruh permukaan pengganjal pintu tersebut adalah ...","468 cm²|360 cm²|414 cm²|540 cm²",0,"Sisi miring alas = √(9² + 12²) = 15 cm. Luas alas = ½ × 9 × 12 = 54; keliling alas = 36.\nLP = 2(54) + 36 × 10 = 468 cm²."],
+[2,3,"Sebuah kotak kado kecil berbentuk balok berukuran 8 cm × 6 cm × 4 cm. Kotak kado besar sejenis dibuat dengan semua ukuran (panjang, lebar, dan tinggi) 1,5 kali ukuran kotak kecil. Pernyataan yang benar mengenai kedua kotak tersebut adalah ...","Volume kotak besar 1,5 kali volume kotak kecil, yaitu 288 cm³.|Perbandingan volume kotak kecil dan kotak besar 8 : 27, dengan volume kotak besar 648 cm³.|Perbandingan volume kotak kecil dan kotak besar 4 : 9, dengan volume kotak besar 432 cm³.|Perbandingan volume kotak kecil dan kotak besar 8 : 27, dengan volume kotak besar 576 cm³.",1,"Faktor skala k = 1,5, sehingga perbandingan volume = k³ = 3,375 = 27/8, yaitu 8 : 27.\nV kecil = 8 × 6 × 4 = 192 cm³; V besar = 192 × 3,375 = 648 cm³."],
+[2,2,"Bak penampung air hujan berbentuk balok memiliki luas alas 0,8 m². Bak tersebut berisi 560 liter air. Kedalaman air dalam bak adalah ...","0,7 cm|7 cm|70 cm|700 cm",2,"560 liter = 0,56 m³. Kedalaman = V : luas alas = 0,56 : 0,8 = 0,7 m = 70 cm."],
+[2,3,"Panitia pameran UMKM Indramayu memesan wadah pajangan dari kaca berbentuk balok tanpa tutup dengan panjang 80 cm, lebar 50 cm, dan tinggi 40 cm. Harga kaca Rp90.000 per m². Karena ada bagian yang terbuang saat pemotongan, kaca yang dibeli harus 10% lebih banyak daripada luas kaca yang terpasang. Biaya pembelian kaca untuk satu wadah adalah ...","Rp116.640|Rp129.600|Rp182.160|Rp142.560",3,"Luas kaca tanpa tutup = (0,8 × 0,5) + 2(0,8 × 0,4) + 2(0,5 × 0,4) = 0,4 + 0,64 + 0,4 = 1,44 m².\nKaca dibeli 110% = 1,584 m². Biaya = 1,584 × 90.000 = Rp142.560."],
+[3,1,"Pada sebuah lingkaran berpusat di O, titik A dan B terletak pada lingkaran, dan ruas garis AB tidak melalui titik O. Ruas garis AB disebut ...","diameter|tali busur|jari-jari|apotema",1,"Ruas garis yang menghubungkan dua titik pada lingkaran dan tidak melalui pusat adalah tali busur. Diameter melalui pusat; jari-jari menghubungkan pusat dengan lingkaran; apotema adalah jarak pusat ke tali busur."],
+[3,1,"Pada lingkaran berpusat di O, titik A, B, dan C terletak pada lingkaran. Sudut pusat ∠AOB dan sudut keliling ∠ACB sama-sama menghadap busur AB. Hubungan yang benar antara kedua sudut tersebut adalah ...","∠AOB = 2 × ∠ACB|∠AOB = ∠ACB|∠AOB = ½ × ∠ACB|∠AOB + ∠ACB = 180°",0,"Sudut pusat besarnya dua kali sudut keliling yang menghadap busur yang sama."],
+[3,1,"Sebuah juring lingkaran memiliki sudut pusat 72°. Perbandingan luas juring tersebut terhadap luas lingkarannya adalah ...","1 : 6|1 : 4|1 : 5|1 : 3",2,"72°/360° = 1/5, jadi perbandingannya 1 : 5."],
+[3,2,"Sebuah piring hias berbentuk lingkaran berdiameter 28 cm. Sebagian permukaannya berbentuk juring dengan sudut pusat 90° dan dihiasi motif batik, sedangkan sisanya polos. Luas permukaan piring yang polos adalah ...","154 cm²|616 cm²|462 cm²|1.848 cm²",2,"r = 14 cm. Luas lingkaran = 22/7 × 14² = 616. Luas juring 90° = ¼ × 616 = 154.\nLuas polos = 616 − 154 = 462 cm²."],
+[3,2,"Lapangan latihan atletik berbentuk lingkaran dengan diameter 70 m. Dalam satu sesi latihan, Rendi berlari mengelilingi lapangan sebanyak 8 putaran. Jarak total yang ditempuh Rendi adalah ...","880 m|3.520 m|3.850 m|1.760 m",3,"Keliling = πd = 22/7 × 70 = 220 m. Delapan putaran = 8 × 220 = 1.760 m."],
+[3,2,"Sebuah hiasan dinding berbentuk lingkaran dengan jari-jari 14 cm. Salah satu bagian motifnya berbentuk juring dengan sudut pusat 135°. Luas juring tersebut adalah ...","231 cm²|154 cm²|308 cm²|616 cm²",0,"Luas lingkaran = 22/7 × 14² = 616. Luas juring = 135/360 × 616 = 231 cm²."],
+[3,2,"Sebuah taman berbentuk lingkaran dengan diameter 28 m. Di tepi taman akan ditanam pohon mengelilingi taman sepenuhnya dengan jarak antarpohon 4 m (diukur sepanjang keliling). Banyak pohon yang dibutuhkan adalah ...","11 pohon|22 pohon|21 pohon|23 pohon",1,"Keliling = 22/7 × 28 = 88 m. Banyak pohon = 88 : 4 = 22. Pada lingkaran tertutup tidak perlu ditambah atau dikurangi 1."],
+[4,1,"Sebuah bangun ruang tersusun atas satu alas berbentuk lingkaran dan satu selimut berbentuk juring, serta memiliki jari-jari, tinggi, dan garis pelukis. Bangun ruang tersebut adalah ...","tabung|bola|limas segiempat|kerucut",3,"Satu alas lingkaran, selimut berbentuk juring, serta garis pelukis adalah ciri kerucut."],
+[4,1,"Sebuah bangun ruang sisi lengkung memiliki alas dan tutup berbentuk lingkaran yang kongruen serta selimut berbentuk persegi panjang. Rumus luas permukaan bangun ruang tersebut adalah ...","2πr(r + t)|πr(r + s)|4πr²|πr²t",0,"Tabung: LP = 2πr² + 2πrt = 2πr(r + t). πr(r + s) adalah kerucut, 4πr² bola, πr²t volume tabung."],
+[4,2,"Tandon air berbentuk tabung dengan diameter 1,4 m dan tinggi 2 m. Kapasitas maksimal tandon tersebut adalah ... liter.","308|3.080|6.160|12.320",1,"r = 0,7 m. V = 22/7 × 0,7² × 2 = 3,08 m³ = 3.080 liter (1 m³ = 1.000 liter)."],
+[4,2,"Corong penyaring berbentuk kerucut dengan diameter 14 cm dan tinggi 12 cm. Kapasitas maksimal corong tersebut adalah ...","308 cm³|1.848 cm³|2.464 cm³|616 cm³",3,"r = 7 cm. V = ⅓ × 22/7 × 7² × 12 = 616 cm³."],
+[4,2,"Topi caping petani berbentuk kerucut tanpa alas dengan diameter 42 cm dan panjang garis pelukis 30 cm. Luas anyaman bambu yang dibutuhkan untuk membuat satu topi tersebut adalah ...","3.366 cm²|3.960 cm²|1.980 cm²|990 cm²",2,"r = 21 cm. Luas selimut = πrs = 22/7 × 21 × 30 = 1.980 cm². Topi tanpa alas, jadi alas tidak dihitung."],
+[4,2,"Kubah sebuah bangunan berbentuk setengah bola terbuka (tanpa alas) dengan diameter 14 m. Luas permukaan bagian luar kubah tersebut adalah ...","308 m²|154 m²|462 m²|616 m²",0,"Setengah bola terbuka: luas = ½ × 4πr² = 2πr² = 2 × 22/7 × 7² = 308 m²."],
+[0,3,"Sanggar seni sekolah mendapat anggaran Rp1.450.000 untuk membeli kanvas dan set cat akrilik. Harga satu kanvas Rp75.000 dan harga satu set cat Rp50.000. Sanggar membeli seluruhnya 24 barang (kanvas dan set cat), dan seluruh anggaran habis terpakai.\na. Tulislah model matematika berbentuk SPLDV dari masalah tersebut.\nb. Tentukan banyak kanvas dan banyak set cat yang dibeli.\nc. Jika anggaran naik menjadi Rp1.550.000 dengan jumlah barang tetap 24 dan seluruh anggaran habis terpakai, berapa pertambahan banyak kanvas yang dapat dibeli?",null,0,"Pedoman penskoran (maks 8)\na (3): Misalkan kanvas = x, cat = y. Model: x + y = 24 dan 75.000x + 50.000y = 1.450.000.\nb (3): y = 24 − x, lalu 75.000x + 50.000(24 − x) = 1.450.000, sehingga 25.000x = 250.000. Diperoleh x = 10 dan y = 14: 10 kanvas dan 14 set cat.\nc (2): 25.000x = 1.550.000 − 1.200.000 = 350.000, sehingga x = 14. Pertambahan = 14 − 10 = 4 kanvas."],
+[2,3,"Sebuah usaha keripik merancang dua desain kemasan dengan volume sama, yaitu 1.440 cm³. Desain I berbentuk balok berukuran 20 cm × 9 cm × 8 cm. Desain II berbentuk prisma segitiga dengan alas segitiga siku-siku bersisi 12 cm, 16 cm, dan 20 cm, serta tinggi prisma 15 cm. Harga bahan karton Rp20 per cm² (abaikan sisa bahan dan lipatan).\na. Tunjukkan bahwa volume Desain II sama dengan 1.440 cm³.\nb. Hitung luas permukaan Desain I dan Desain II.\nc. Tentukan desain yang paling efisien, lalu hitung selisih biaya bahan untuk 500 kemasan.",null,0,"Pedoman penskoran (maks 8)\na (1): V Desain II = ½ × 12 × 16 × 15 = 96 × 15 = 1.440 cm³.\nb (4): LP Desain I = 2(20×9 + 20×8 + 9×8) = 2(180 + 160 + 72) = 824 cm². LP Desain II = 2(96) + (12 + 16 + 20) × 15 = 192 + 720 = 912 cm².\nc (3): Desain I paling efisien karena luas permukaannya lebih kecil (824 < 912) pada volume yang sama. Selisih = 88 cm². Selisih biaya = 88 × Rp20 × 500 = Rp880.000."],
+[3,3,"Sekolah merancang taman berbentuk lingkaran dengan diameter 21 m. Di sekeliling taman dipasang pagar kawat 3 tingkat mengikuti tepi taman, kecuali bagian gerbang masuk yang berbentuk busur dengan sudut pusat 60° (tidak dipagari). Kebutuhan kawat ditambah 10% untuk sambungan dan pengikat. Harga kawat Rp12.000 per meter. Gunakan π = 22/7.\na. Hitunglah keliling taman.\nb. Hitunglah panjang busur yang dipagari untuk satu tingkat.\nc. Hitunglah total panjang kawat yang harus dibeli.\nd. Hitunglah total biaya pembelian kawat.",null,0,"Pedoman penskoran (maks 8)\na (1): K = 22/7 × 21 = 66 m.\nb (1): Busur yang dipagari = (360° − 60°)/360° × 66 = 5/6 × 66 = 55 m.\nc (3): 3 tingkat = 3 × 55 = 165 m. Ditambah 10% = 165 × 1,1 = 181,5 m.\nd (3): Biaya = 181,5 × 12.000 = Rp2.178.000."],
+[4,2,"Dua wadah berbentuk tabung. Wadah A berdiameter 14 cm dan tinggi 20 cm. Wadah B dibuat dengan jari-jari dan tinggi masing-masing 2 kali jari-jari dan tinggi wadah A. Gunakan π = 22/7.\na. Hitunglah kapasitas maksimal wadah A dalam liter.\nb. Hitunglah kapasitas maksimal wadah B dalam liter.\nc. Berapa kali kapasitas wadah B dibandingkan wadah A? Jelaskan alasanmu.",null,0,"Pedoman penskoran (maks 8)\na (2): r = 7, t = 20. V = 22/7 × 7² × 20 = 3.080 cm³ = 3,08 liter.\nb (3): r = 14, t = 40. V = 22/7 × 14² × 40 = 24.640 cm³ = 24,64 liter.\nc (3): 24,64 : 3,08 = 8 kali. Alasannya, jari-jari dan tinggi sama-sama dikali 2, sehingga volume dikali 2² × 2 = 2³ = 8."],
+[4,3,"Sebuah produsen es krim membuat produk berbentuk gabungan kerucut dan setengah bola. Bagian setengah bola menempel tepat pada alas kerucut. Diameter alas kerucut dan setengah bola 6 cm, sedangkan tinggi kerucut 8 cm. Biaya produksi Rp50 per cm³. Gunakan π = 3,14.\na. Hitunglah volume bagian kerucut.\nb. Hitunglah volume bagian setengah bola.\nc. Hitunglah total biaya produksi untuk 200 produk.\nd. Jika setiap produk dijual Rp9.000, hitunglah keuntungan dari penjualan seluruh 200 produk.",null,0,"Pedoman penskoran (maks 8)\na (1): V kerucut = ⅓ × 3,14 × 3² × 8 = 75,36 cm³.\nb (1): V setengah bola = ⅔ × 3,14 × 3³ = 56,52 cm³.\nc (3): V total = 131,88 cm³. Biaya satu produk = 131,88 × 50 = Rp6.594. Untuk 200 produk = Rp1.318.800.\nd (3): Untung per produk = 9.000 − 6.594 = Rp2.406. Untuk 200 produk = Rp481.200."]
+];
+// Satu paket per sekolah, kelas, dan semester. Tambah objek baru di sini untuk paket lain.
+const P=[{sekolah:"SMP (umum)",kelas:"IX",semester:"Ganjil",judul:"Latihan ASAS Matematika",durasi:120,soal:S}];
+
+const $=s=>document.querySelector(s),app=$("#app"),LT="ABCD",LV=["","L1 Pengetahuan/Pemahaman","L2 Penerapan","L3 Analisis"];
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const KEY="asas-mtk-riwayat-v1";let okLS=true;
+const rd=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){okLS=false;return[]}};
+const wr=a=>{try{localStorage.setItem(KEY,JSON.stringify(a.slice(-20)))}catch(e){okLS=false}};
+const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let pk,Q,n,end,tid,rec,H,sel={},flt="all";
+
+function fig(f){
+ if(f=="g6"){const X=x=>30*(x+2)+5,Y=y=>30*(4-y)+5,L=(a,b,c,d,col)=>`<line x1="${X(a)}" y1="${Y(b)}" x2="${X(c)}" y2="${Y(d)}" stroke="${col}" stroke-width="2"/>`;
+  const pt=(x,y)=>`<circle cx="${X(x)}" cy="${Y(y)}" r="3" fill="var(--ink)"/>`;
+  return `<svg class="f" viewBox="0 0 220 190" role="img" aria-label="Grafik garis p dan q berpotongan di (2, 1)"><line class="ax" x1="5" y1="${Y(0)}" x2="215" y2="${Y(0)}"/><line class="ax" x1="${X(0)}" y1="5" x2="${X(0)}" y2="185"/>${L(-2,3,5,-.5,"var(--ac)")}${L(.5,-2,3.5,4,"var(--bad)")}${[[0,2],[4,0],[1,-1],[3,3],[2,1]].map(p=>pt(...p)).join("")}<text x="${X(-1.9)}" y="${Y(3)-4}">p</text><text x="${X(3.6)}" y="${Y(3.8)}">q</text><text x="${X(2)+5}" y="${Y(1)-5}">(2, 1)</text><text x="${X(5)-8}" y="${Y(0)-4}">x</text><text x="${X(0)+4}" y="14">y</text></svg>`}
+ if(f=="g9"){const b=(x,y,t)=>`<rect class="bx" x="${x}" y="${y}" width="40" height="26"/><text x="${x+20}" y="${y+17}" text-anchor="middle">${t}</text>`;
+  return `<svg class="f" viewBox="0 0 180 96" role="img" aria-label="Jaring-jaring balok: baris I, II, III, IV; V di atas II; VI di bawah II">${b(45,4,"V")}${["I","II","III","IV"].map((t,i)=>b(5+40*i,30,t)).join("")}${b(45,56,"VI")}</svg>`}
+ return ""}
+
+function home(){clearInterval(tid);H=rd();
+ const sk=[...new Set(P.map(p=>p.sekolah))];sel.sk=sk.includes(sel.sk)?sel.sk:sk[0];
+ const kl=[...new Set(P.filter(p=>p.sekolah==sel.sk).map(p=>p.kelas))];sel.kl=kl.includes(sel.kl)?sel.kl:kl[0];
+ const sm=P.filter(p=>p.sekolah==sel.sk&&p.kelas==sel.kl).map(p=>p.semester);sel.sm=sm.includes(sel.sm)?sel.sm:sm[0];
+ const p=P.find(p=>p.sekolah==sel.sk&&p.kelas==sel.kl&&p.semester==sel.sm),o=(a,v)=>a.map(x=>`<option${x==v?" selected":""}>${esc(x)}</option>`).join("");
+ const pg=p.soal.filter(s=>s[3]).length,ur=p.soal.length-pg,cm=M.map((m,j)=>[m,p.soal.filter(s=>s[0]==j).length]).filter(x=>x[1]);
+ app.innerHTML=`<h1>${esc(p.judul)}</h1><p class="mu">Latihan di rumah untuk Asesmen Akhir Semester. Pilih paketmu, lalu mulai.</p>
+ <div class="cd"><label for="sk">Sekolah</label><select id="sk">${o(sk,sel.sk)}</select><label for="kl">Kelas</label><select id="kl">${o(kl,sel.kl)}</select><label for="sm">Semester</label><select id="sm">${o(sm,sel.sm)}</select></div>
+ <div class="cd"><b>${p.soal.length} soal</b>: ${pg} pilihan ganda dan ${ur} uraian<br>Waktu ${p.durasi} menit<h2>Materi</h2>${cm.map(x=>`${esc(x[0])}: ${x[1]} soal`).join("<br>")}
+ <p class="mu">Skor: pilihan ganda 2 poin per soal (maks 60), uraian maks 8 poin per soal (maks 40). Uraian dinilai sendiri memakai pedoman di mode tinjau.</p></div>
+ <button class="bt" id="go">Mulai mengerjakan</button>
+ ${H.length?`<h2>Riwayat nilai di perangkat ini</h2><div class="cd">${H.slice(-5).reverse().map(r=>`${new Date(r.t).toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"short"})}: <b>${r.n}</b> (benar ${r.b}, salah ${r.z}, kosong ${r.k})`).join("<br>")}</div>`:""}
+ ${okLS?"":'<p class="bad">Riwayat tidak bisa disimpan di perangkat ini. Latihan tetap bisa dipakai.</p>'}
+ <footer>© Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.</footer>`;
+ $("#sk").onchange=e=>{sel.sk=e.target.value;home()};$("#kl").onchange=e=>{sel.kl=e.target.value;home()};$("#sm").onchange=e=>{sel.sm=e.target.value;home()};
+ $("#go").onclick=()=>start(p,false)}
+
+function start(p,acak){pk=p;const pg=[],ur=[];p.soal.forEach((s,i)=>(s[3]?pg:ur).push(i));if(acak)sh(pg);
+ Q=pg.concat(ur).map(i=>{const s=p.soal[i];let pm=s[3]?s[3].split("|").map((_,j)=>j):null;if(acak&&pm)sh(pm);return{i,pm,a:null,sc:0}});
+ n=0;rec=null;end=Date.now()+p.durasi*60000;clearInterval(tid);tid=setInterval(tick,1000);quiz()}
+function tick(){const r=Math.max(0,end-Date.now()),e=$("#tm");if(e){const m=Math.floor(r/60000),s=Math.floor(r%60000/1000);e.textContent=m+":"+String(s).padStart(2,"0");e.classList.toggle("lo",r<300000)}if(r<=0)finish()}
+const done=it=>it.pm?it.a!==null:!!(it.a&&it.a.trim());
+
+function quiz(){const it=Q[n],s=pk.soal[it.i];
+ app.innerHTML=`<div class="hd"><b>Soal ${n+1} dari ${Q.length}</b><span class="tm" id="tm" role="timer"></span><button class="sm" id="ls">Daftar soal</button></div>
+ <main><div class="cd"><span class="tg">${esc(M[s[0]])}</span><span class="tg">${LV[s[1]]}</span><p class="q">${esc(s[2])}</p>${fig(s[6])}
+ ${it.pm?it.pm.map((oi,d)=>`<button class="op${it.a===d?" sel":""}" data-d="${d}"><i>${LT[d]}</i><span>${esc(s[3].split("|")[oi])}</span></button>`).join(""):`<label for="ua">Tuliskan langkah dan jawabanmu</label><textarea id="ua">${esc(it.a||"")}</textarea>`}</div>
+ <div class="nv"><button class="bt sc" id="pv"${n?"":" disabled"}>Sebelumnya</button><button class="bt" id="nx">${n<Q.length-1?"Berikutnya":"Selesai"}</button></div><footer>© Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.</footer></main>`;
+ tick();$("#ls").onclick=panel;
+ document.querySelectorAll(".op").forEach(b=>b.onclick=()=>{it.a=+b.dataset.d;quiz()});
+ const ua=$("#ua");if(ua)ua.oninput=()=>{it.a=ua.value};
+ $("#pv").onclick=()=>{n--;quiz();scrollTo(0,0)};$("#nx").onclick=()=>{if(n<Q.length-1){n++;quiz();scrollTo(0,0)}else panel()}}
+
+function panel(){const k=Q.filter(it=>!done(it)).length;
+ app.innerHTML=`<div class="hd"><b>Daftar soal</b><span class="tm" id="tm" role="timer"></span></div><main><div class="cd"><div class="gd">${Q.map((it,i)=>`<button class="nu${done(it)?" dn":""}${i==n?" cu":""}" data-i="${i}" aria-label="Soal ${i+1}${done(it)?", terjawab":", belum dijawab"}">${i+1}</button>`).join("")}</div>
+ <p class="mu">Biru = sudah dijawab. Putih = belum dijawab.</p><p><b>${k?`${k} soal belum dijawab.`:"Semua soal sudah dijawab."}</b></p></div>
+ <button class="bt sc" id="bk">Kembali ke soal</button><button class="bt" id="fn">Kumpulkan sekarang</button><footer>© Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.</footer></main>`;
+ tick();document.querySelectorAll(".nu").forEach(b=>b.onclick=()=>{n=+b.dataset.i;quiz();scrollTo(0,0)});$("#bk").onclick=quiz;$("#fn").onclick=finish}
+
+function calc(){let b=0,z=0,k=0,pg=0,ur=0;const pm=M.map(()=>[0,0]);
+ Q.forEach(it=>{const s=pk.soal[it.i],mx=s[3]?2:8;pm[s[0]][1]+=mx;
+  if(s[3]){if(it.a===null)k++;else if(it.pm[it.a]==s[4]){b++;pg+=2;pm[s[0]][0]+=2}else z++}else{ur+=+it.sc||0;pm[s[0]][0]+=+it.sc||0}});
+ return{b,z,k,pg,ur,pm,n:pg+ur}}
+
+function finish(){clearInterval(tid);const c=calc();
+ if(!rec){H=rd();rec={t:Date.now(),n:c.n,b:c.b,z:c.z,k:c.k};H.push(rec);wr(H)}
+ result()}
+function result(){const c=calc();rec.n=c.n;wr(H);
+ app.innerHTML=`<h1>Hasil latihan</h1><div class="cd"><div class="big" id="nl">${c.n}</div><p class="mu">dari 100. Nilai uraian mengikuti penilaian dirimu di mode tinjau (sekarang ${c.ur} dari 40).</p>
+ <div class="row"><div><b class="good">${c.b}</b>benar</div><div><b class="bad">${c.z}</b>salah</div><div><b>${c.k}</b>kosong</div></div><p class="mu">Hitungan benar, salah, kosong untuk 30 soal pilihan ganda. Skor pilihan ganda ${c.pg} dari 60.</p></div>
+ <h2>Nilai per materi</h2><div class="cd">${c.pm.map((x,j)=>x[1]?`<div>${esc(M[j])}: ${x[0]} dari ${x[1]} poin</div><div class="br"><span style="width:${Math.round(100*x[0]/x[1])}%"></span></div>`:"").join("")}</div>
+ <button class="bt" id="tj">Tinjau jawaban dan pembahasan</button><button class="bt sc" id="ul">Ulangi dengan soal diacak</button><button class="bt sc" id="bh">Kembali ke beranda</button>
+ ${okLS?"":'<p class="bad">Riwayat tidak bisa disimpan di perangkat ini.</p>'}<footer>© Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.</footer>`;
+ $("#tj").onclick=()=>{flt="all";review()};$("#ul").onclick=()=>start(pk,true);$("#bh").onclick=home;scrollTo(0,0)}
+
+function review(){const c=calc();
+ const bad=it=>pk.soal[it.i][3]&&it.a!==null&&it.pm[it.a]!=pk.soal[it.i][4],emp=it=>!done(it);
+ const L=Q.filter(it=>flt=="all"||(flt=="salah"&&bad(it))||(flt=="kosong"&&emp(it)));
+ app.innerHTML=`<div class="hd"><b>Tinjau jawaban</b><button class="sm" id="bk">Hasil</button></div><main>
+ <div class="ch"><button data-f="all" class="${flt=="all"?"on":""}">Semua (${Q.length})</button><button data-f="salah" class="${flt=="salah"?"on":""}">Salah (${c.z})</button><button data-f="kosong" class="${flt=="kosong"?"on":""}">Kosong (${Q.filter(emp).length})</button></div>
+ ${L.length?L.map(it=>{const s=pk.soal[it.i],no=it.i+1;
+  const body=it.pm?`${it.pm.map((oi,d)=>{const k=oi==s[4],ch=it.a===d;return `<div class="op ${k?"ok":ch?"no":""}"><i>${LT[d]}</i><span>${esc(s[3].split("|")[oi])}${k?' <span class="good">(kunci)</span>':""}${ch&&!k?' <span class="bad">(jawabanmu)</span>':""}${ch&&k?' <span class="good">(jawabanmu)</span>':""}</span></div>`}).join("")}${it.a===null?'<p class="bad">Tidak dijawab.</p>':""}`
+  :`<p><b>Jawabanmu</b></p><p class="q">${it.a&&it.a.trim()?esc(it.a):"Tidak dijawab."}</p><label for="sc${it.i}">Nilai dirimu (0 sampai 8)</label><select id="sc${it.i}" data-i="${it.i}">${[0,1,2,3,4,5,6,7,8].map(v=>`<option${v==it.sc?" selected":""}>${v}</option>`).join("")}</select>`;
+  return `<div class="cd"><b>Soal ${no}</b> <span class="tg">${esc(M[s[0]])}</span><span class="tg">${LV[s[1]]}</span><p class="q">${esc(s[2])}</p>${fig(s[6])}${body}<div class="pb"><b>${it.pm?"Pembahasan":"Pedoman dan pembahasan"}</b>\n${esc(s[5])}</div></div>`}).join(""):'<div class="cd">Tidak ada soal pada filter ini.</div>'}
+ <button class="bt" id="ul">Ulangi dengan soal diacak</button><button class="bt sc" id="bh">Kembali ke beranda</button><footer>© Kak Nur Khalimah. Dilarang memperbanyak tanpa izin.</footer></main>`;
+ $("#bk").onclick=result;$("#ul").onclick=()=>start(pk,true);$("#bh").onclick=home;
+ document.querySelectorAll(".ch button").forEach(b=>b.onclick=()=>{flt=b.dataset.f;review()});
+ document.querySelectorAll("select[data-i]").forEach(e=>e.onchange=()=>{const it=Q.find(x=>x.i==e.dataset.i);it.sc=+e.value;rec.n=calc().n;wr(H)})}
+home();
+</script></body></html>
